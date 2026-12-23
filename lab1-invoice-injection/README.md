@@ -1,0 +1,1 @@
+Hands-on labs in AI security: attacking and defending LLM applications.
